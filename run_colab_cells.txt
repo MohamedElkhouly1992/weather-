@@ -1,0 +1,10 @@
+# Cell 1
+!pip install -q pandas numpy requests openpyxl
+
+# Cell 2: upload the bundle files or unzip the bundle first
+!python generate_new_mansoura_weather.py --config config_new_mansoura_weather.json --output_dir New_Mansoura_weather_2020_2024
+
+# Cell 3: zip and download outputs
+!zip -r New_Mansoura_weather_2020_2024_outputs.zip New_Mansoura_weather_2020_2024
+from google.colab import files
+files.download('New_Mansoura_weather_2020_2024_outputs.zip')

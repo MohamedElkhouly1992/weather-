@@ -1,0 +1,27 @@
+{
+  "site_name": "New Mansoura",
+  "country": "Egypt",
+  "latitude": 31.4797,
+  "longitude": 31.4327,
+  "timezone": 2.0,
+  "elevation_m": 5.0,
+  "start_year": 2020,
+  "end_year": 2024,
+  "time_standard": "LST",
+  "community": "SB",
+  "drop_leap_day_for_epw": true,
+  "parameters": [
+    "T2M",
+    "T2MDEW",
+    "RH2M",
+    "PS",
+    "WS10M",
+    "WD10M",
+    "PRECTOTCORR",
+    "ALLSKY_SFC_SW_DWN",
+    "ALLSKY_SFC_SW_DNI",
+    "ALLSKY_SFC_SW_DIFF",
+    "CLOUD_AMT"
+  ],
+  "notes": "Coordinates are approximate for New Mansoura City. NASA POWER hourly data are gridded reanalysis/satellite products, not an on-site weather station."
+}
